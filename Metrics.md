@@ -1,18 +1,24 @@
 This page gives an overview of metrics that can be or might someday be supported by coderadar.
 
 # File Metrics
-File Metrics are metrics that describe a single source code file.
+File Metrics are metrics that describe a single source code file. These metrics can be aggregated over several files or the whole codebase.
 
 | Metric name   | Description   | Comment 
 | --------------|---------------|--------
 | Lines of Code | Lines of Code for each programming language and aggregated over all languages. |
+| Comment lines | No. of comment lines in a file
 | Checkstyle Violations | One metric for each checkstyle violation (Java). |
 | Findbugs Violations | One metric for each Findbugs violation | Findbugs operates on bytecode not on source files!|
 | No. of changes | Total number of changes of a file |
 | Nested Blocks 4+/5+/6+ ... | Number of Blocks at given nested level or above |
 | No. of Committers | Number of people who touched a file | Only valid between two commits!
 | Cyclomatic complexity | 
-
+| No. of ToDos | No. of TODO-Comments in a file | Must be configurable as to which todo-patterns should be counted
+| WTF-Count | No. of bad words in a file | Must be configurable as to which bad words should be counted
+| No. of imports| No. of imports in a file (i.e. No. of dependencies)
+| Undocumented API | Public members that are not documented with Javadoc
+| JSHint Violations | One metric for each JSHint violation (Javascript)
+| Test Coverage (Lines / Methods / Classes) | Percentage of Lines / Methods / Classes that are covered by unit tests|
 
 # Derived File Metrics
 Derived Metrics are metrics that are calculated out of other metrics.
@@ -25,6 +31,10 @@ Derived Metrics are metrics that are calculated out of other metrics.
 | Weighted Nested Blocks | Combines Nested Blocks 4+/5+/6+ ... each with a weight (4, 5, 6, ...) to make a single complexity metric
 |
 
-
+# Fileset Metrics
+Fileset Metrics are metrics that are calculated over a whole set of files
+| Metric name   | Description   | Comment 
+| --------------|---------------|--------
+| 
 
  
