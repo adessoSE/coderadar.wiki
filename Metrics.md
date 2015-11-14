@@ -3,15 +3,15 @@ This page gives an overview of metrics that can be or might someday be supported
 # File Metrics
 File Metrics are metrics that describe a single source code file. These metrics can be aggregated over several files or the whole codebase.
 
-| Metric name   | Description   | Comment 
-| --------------|---------------|--------
-| Lines of Code | Lines of Code for each programming language and aggregated over all languages. |
-| Lines per Method / Class | 
-| Comment lines | No. of comment lines in a file
-| Checkstyle Violations | One metric for each checkstyle violation (Java). |
-| Findbugs Violations | One metric for each Findbugs violation | Findbugs operates on bytecode not on source files!|
-| No. of changes | Total number of changes of a file |
-| Nested Blocks 4+/5+/6+ ... | Number of Blocks at given nested level or above |
+| Metric name   | Description   | Comment | Input
+| --------------|---------------|---------|-------
+| Lines of Code | Lines of Code for each programming language and aggregated over all languages. ||Source Code File
+| Lines per Method / Class | ||Source Code File
+| Comment lines | No. of comment lines in a file | |Source Code File
+| Checkstyle Violations | One metric for each checkstyle violation (Java). | |Source Code File
+| Findbugs Violations | One metric for each Findbugs violation | Findbugs operates on bytecode not on source files!| Bytecode File
+| No. of changes | Total number of changes of a file | |Source Code File
+| Nested Blocks 4+/5+/6+ ... | Number of Blocks at given nested level or above | |Source Code File
 | No. of Committers | Number of people who touched a file | Only valid between two commits!
 | Cyclomatic complexity | 
 | No. of ToDos | No. of TODO-Comments in a file | Must be configurable as to which todo-patterns should be counted
