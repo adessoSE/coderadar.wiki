@@ -6,6 +6,7 @@ File Metrics are metrics that describe a single source code file. These metrics 
 | Metric name   | Description   | Comment 
 | --------------|---------------|--------
 | Lines of Code | Lines of Code for each programming language and aggregated over all languages. |
+| Lines per Method / Class | 
 | Comment lines | No. of comment lines in a file
 | Checkstyle Violations | One metric for each checkstyle violation (Java). |
 | Findbugs Violations | One metric for each Findbugs violation | Findbugs operates on bytecode not on source files!|
@@ -19,6 +20,10 @@ File Metrics are metrics that describe a single source code file. These metrics 
 | Undocumented API | Public members that are not documented with Javadoc
 | JSHint Violations | One metric for each JSHint violation (Javascript)
 | Test Coverage (Lines / Methods / Classes) | Percentage of Lines / Methods / Classes that are covered by unit tests|
+| Depth of Inheritance Tree | Depth of ancestor hierarchy | Can only be calculated within a whole set of classes
+| Number of Children | Number of child classes | Can only be calculated within a wholse set of classes
+| Methods per Classe | Number of methods within a class
+
 
 # Derived File Metrics
 Derived Metrics are metrics that are calculated out of other metrics.
@@ -35,6 +40,6 @@ Derived Metrics are metrics that are calculated out of other metrics.
 Fileset Metrics are metrics that are calculated over a whole set of files
 | Metric name   | Description   | Comment 
 | --------------|---------------|--------
-| 
+| Code Duplication | Percentage of duplicate code | must be further specified!
 
  
