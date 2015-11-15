@@ -39,6 +39,7 @@ Derived Metrics are metrics that are calculated out of other metrics.
 
 # Fileset Metrics
 Fileset Metrics are metrics that are calculated over a whole set of files
+
 | Metric name   | Description   | Comment 
 | --------------|---------------|--------
 | Code Duplication | Percentage of duplicate code | must be further specified!
