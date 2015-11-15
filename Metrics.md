@@ -7,22 +7,23 @@ File Metrics are metrics that describe a single source code file. These metrics 
 | --------------|---------------|---------|-------
 | Lines of Code | Lines of Code for each programming language and aggregated over all languages. ||Source Code File
 | Lines per Method / Class | ||Source Code File
+| Methods per Class | Number of methods within a class | | Source Code File
 | Comment lines | No. of comment lines in a file | |Source Code File
 | Checkstyle Violations | One metric for each checkstyle violation (Java). | |Source Code File
 | Findbugs Violations | One metric for each Findbugs violation | Findbugs operates on bytecode not on source files!| Bytecode File
 | No. of changes | Total number of changes of a file | |Source Code File
 | Nested Blocks 4+/5+/6+ ... | Number of Blocks at given nested level or above | |Source Code File
-| No. of Committers | Number of people who touched a file | Only valid between two commits!
-| Cyclomatic complexity | 
-| No. of ToDos | No. of TODO-Comments in a file | Must be configurable as to which todo-patterns should be counted
-| WTF-Count | No. of bad words in a file | Must be configurable as to which bad words should be counted
-| No. of imports| No. of imports in a file (i.e. No. of dependencies)
-| Undocumented API | Public members that are not documented with Javadoc
-| JSHint Violations | One metric for each JSHint violation (Javascript)
-| Test Coverage (Lines / Methods / Classes) | Percentage of Lines / Methods / Classes that are covered by unit tests|
-| Depth of Inheritance Tree | Depth of ancestor hierarchy | Can only be calculated within a whole set of classes
-| Number of Children | Number of child classes | Can only be calculated within a wholse set of classes
-| Methods per Classe | Number of methods within a class
+| No. of Committers | Number of people who touched a file | Only valid between two commits! |No. of Committers in Start Commit, No. of Committers in End Commit
+| Cyclomatic complexity | | | Source Code File?
+| No. of ToDos | No. of TODO-Comments in a file | Must be configurable as to which todo-patterns should be counted | Source Code File
+| WTF-Count | No. of bad words in a file | Must be configurable as to which bad words should be counted | Source Code File
+| No. of imports| No. of imports in a file (i.e. No. of dependencies) | | Source Code File
+| Undocumented API | Public members that are not documented with Javadoc | | Source Code File
+| JSHint Violations | One metric for each JSHint violation (Javascript) | | Source Code File
+| Test Coverage (Lines / Methods / Classes) | Percentage of Lines / Methods / Classes that are covered by unit tests| Coverage Result from build process
+| Depth of Inheritance Tree | Depth of ancestor hierarchy | Can only be calculated within a whole set of classes | All Source Code Files
+| Number of Children | Number of child classes | Can only be calculated within a wholse set of classes | All Source Code Files
+
 
 
 # Derived File Metrics
