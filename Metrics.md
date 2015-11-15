@@ -20,7 +20,7 @@ File Metrics are metrics that describe a single source code file. These metrics 
 | No. of imports| No. of imports in a file (i.e. No. of dependencies) | | Source Code File
 | Undocumented API | Public members that are not documented with Javadoc | | Source Code File
 | JSHint Violations | One metric for each JSHint violation (Javascript) | | Source Code File
-| Test Coverage (Lines / Methods / Classes) | Percentage of Lines / Methods / Classes that are covered by unit tests| Coverage Result from build process
+| Test Coverage (Lines / Methods / Classes) | Percentage of Lines / Methods / Classes that are covered by unit tests| | Coverage Result from build process
 | Depth of Inheritance Tree | Depth of ancestor hierarchy | Can only be calculated within a whole set of classes | All Source Code Files
 | Number of Children | Number of child classes | Can only be calculated within a wholse set of classes | All Source Code Files
 
