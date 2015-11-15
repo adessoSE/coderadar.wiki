@@ -9,6 +9,7 @@ File Metrics are metrics that describe a single source code file. These metrics 
 | Lines per Method / Class | ||Source Code File
 | Methods per Class | Number of methods within a class | | Source Code File
 | Comment lines | No. of comment lines in a file | |Source Code File
+| Percentage of Comments | Percentage of comments relative to all code lines | |
 | Checkstyle Violations | One metric for each checkstyle violation (Java). | |Source Code File
 | Findbugs Violations | One metric for each Findbugs violation | Findbugs operates on bytecode not on source files!| Bytecode File
 | No. of changes | Total number of changes of a file | |Source Code File
@@ -17,12 +18,13 @@ File Metrics are metrics that describe a single source code file. These metrics 
 | Cyclomatic complexity | | | Source Code File?
 | No. of ToDos | No. of TODO-Comments in a file | Must be configurable as to which todo-patterns should be counted | Source Code File
 | WTF-Count | No. of bad words in a file | Must be configurable as to which bad words should be counted | Source Code File
-| No. of imports| No. of imports in a file (i.e. No. of dependencies) | | Source Code File
 | Undocumented API | Public members that are not documented with Javadoc | | Source Code File
 | JSHint Violations | One metric for each JSHint violation (Javascript) | | Source Code File
 | Test Coverage (Lines / Methods / Classes) | Percentage of Lines / Methods / Classes that are covered by unit tests| | Coverage Result from build process
 | Depth of Inheritance Tree | Depth of ancestor hierarchy | Can only be calculated within a whole set of classes | All Source Code Files
 | Number of Children | Number of child classes | Can only be calculated within a whole set of classes | All Source Code Files
+| Afferent Couplings | Number of classes that depend upon this class| Must be calculated specifically for packages, cannot be aggregated | All Source Code Files
+| Efferent Couplings | Number of classes this class depends on | Must be calculated specifically for packages, cannot be aggregated | All Source Code Files
 
 
 
@@ -43,5 +45,6 @@ Fileset Metrics are metrics that are calculated over a whole set of files
 | Metric name   | Description   | Comment 
 | --------------|---------------|--------
 | Code Duplication | Percentage of duplicate code | must be further specified!
+| Abstractness | Ratio of number of abstract classes and interfaces to the total number of classes | 
 
  
