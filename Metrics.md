@@ -20,7 +20,8 @@ File Metrics are metrics that describe a single source code file. These metrics 
 | WTF-Count | No. of bad words in a file | Must be configurable as to which bad words should be counted | Source Code File
 | Undocumented API | Public members that are not documented with Javadoc | | Source Code File
 | JSHint Violations | One metric for each JSHint violation (Javascript) | | Source Code File
-| Test Coverage (Lines / Methods / Classes) | Percentage of Lines / Methods / Classes that are covered by unit tests| | Coverage Result from build process
+| Javascript Test Coverage | Percentage of Lines / Files that are covered by unit tests | | Coverage Result from Istanbul?
+| Java Test Coverage (Lines / Methods / Classes) | Percentage of Lines / Methods / Classes that are covered by unit tests| | Coverage Result from build process (Cobertura?)
 | Depth of Inheritance Tree | Depth of ancestor hierarchy | Can only be calculated within a whole set of classes | All Source Code Files
 | Number of Children | Number of child classes | Can only be calculated within a whole set of classes | All Source Code Files
 | Afferent Couplings | Number of classes that depend upon this class| Must be calculated specifically for packages, cannot be aggregated | All Source Code Files
