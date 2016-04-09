@@ -1,0 +1,1 @@
+VCS metadata like commit date, authors, number of changes over time and other VCS-based metrics have to be supported. A central use case is analyzing metrics changes over time. To visualize metrics changes over time, the user must be able to select two commits to view the changes between them.
