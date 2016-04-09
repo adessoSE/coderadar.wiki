@@ -1,1 +1,1 @@
-If a file has been moved or renamed, its metrics are not to be lost but kept so that a user can view the corrent metrics history on a file even after a refactoring.
+If a file has been moved or renamed, its metrics are not to be lost but kept so that a user can view the correct metrics history on a file even after a refactoring.
