@@ -1,8 +1,8 @@
-Input:
+# Input:
 * a date range
 * a set of selected metrics
 
-Output:
+# Output:
 The system loads the selected metric values of the first and last commit within the specified date range. The following information is displayed for each selected metric:
 * the name of the metric
 * the description of the metric (may be hidden by default, i.e. behind a button or popover)
