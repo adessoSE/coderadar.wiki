@@ -1,0 +1,1 @@
+![Architecture Diagram](https://raw.githubusercontent.com/thombergs/coderadar/master/docs/coderadar-architecture.png)
