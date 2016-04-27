@@ -9,3 +9,6 @@ Coderadar should be able to interpret VCS metadata to recognize which files have
 
 # Quality Profiles
 Users should be able to select which metrics are most important to them and combine them to a "quality profile". With such a profile they should be able to monitor quality changes for each commit to the codebase.
+
+# Incremental Quality Monitoring
+Quality metrics should be made available for each commit into a VCS. The user should be able to view quality metrics for each commit and compare them to thos of another commit.
