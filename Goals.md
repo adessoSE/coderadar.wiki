@@ -1,8 +1,11 @@
 # Ease of use
-It should be easy to analyze source code and view the results with coderadar. Minimal configuration.
+It should be easy to analyze source code and view the results with coderadar. Minimal configuration. User friendly interface.
 
 # Incremental analysis
 Source code analysis needs time and processing resources. For each commit in a VCS analysis runs only on those files that actually have changed. 
 
 # Refactoring support
 Coderadar should be able to interpret VCS metadata to recognize which files have been renamed or moved and not treat a renamed/moved file as a new one and thus distort source code metrics.
+
+# Quality Profiles
+Users should be able to select which metrics are most important to them and combine them to a "quality profile". With such a profile they should be able to monitor quality changes for each commit to the codebase.
