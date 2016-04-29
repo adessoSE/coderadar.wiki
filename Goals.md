@@ -1,5 +1,6 @@
 # Ease of use
-It should be easy to analyze source code and view the results with coderadar. Minimal configuration. User friendly interface.
+It should be easy to analyze source code and view the results with coderadar. Minimal configuration. User friendly interface. 
+* automatically checks out a remote VCS repository and runs analyses over a set of commits
 
 # Incremental analysis
 Source code analysis needs time and processing resources. For each commit in a VCS analysis runs only on those files that actually have changed. 
