@@ -26,6 +26,7 @@ File Metrics are metrics that describe a single source code file. These metrics 
 | Number of Children | Number of child classes | Can only be calculated within a whole set of classes | All Source Code Files
 | Afferent Couplings | Number of classes that depend upon this class| Must be calculated specifically for packages, cannot be aggregated | All Source Code Files
 | Efferent Couplings | Number of classes this class depends on | Must be calculated specifically for packages, cannot be aggregated | All Source Code Files
+| Unused Code | Number of Lines of Code that are not used by other code | All Source Code Files
 
 
 
