@@ -1,0 +1,2 @@
+# Publish REST API documentation
+The documentation of the REST API is created with asciidoc during the gradle build. If you want to publish the current version of the documentation to github pages, run the gradle task "publishGhPages" on the coderadar-webapp module.
