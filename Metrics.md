@@ -39,7 +39,7 @@ Derived Metrics are metrics that are calculated out of other metrics.
 | No. of changes in commit range | Number of changes of a file between two commits | Can only be calculated between two commits: (No. of changes at commit 2 - No. of changes at commit 1)
 | Days/Weeks/Months with changes | Number of Days/Weeks/Months in which at least one change was made to a file
 | Weighted Nested Blocks | Combines Nested Blocks 4+/5+/6+ ... each with a weight (4, 5, 6, ...) to make a single complexity metric
-|
+| No. of committers| The number of committers that touched a file in a certain time range
 
 # Fileset Metrics
 Fileset Metrics are metrics that are calculated over a whole set of files
