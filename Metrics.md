@@ -3,10 +3,10 @@ This page gives an overview of metrics that can be or might someday be supported
 # Code Size Metrics
 | Metric name   | Description   | Aggregation | Analyzer
 | --------------|---------------|---------|-------
-| coderadar:size:loc:<LANGUAGE>           | Physical Lines of code including empty lines and comments. | SUM | to be done
-| coderadar:size:sloc:<LANGUAGE>          | Lines of code without empty lines and comments | SUM | to be done
-| coderadar:size:cloc:<LANGUAGE>          | Comment lines of code. | SUM | to be done
-| coderadar:size:eloc:<LANGUAGE>          | Effective Lines of Code (SLOC without "header" and "footer" lines like single braces or import statements) | SUM | to be done
+| coderadar:size:loc:&lt;LANGUAGE&gt;           | Physical Lines of code including empty lines and comments. | SUM | to be done
+| coderadar:size:sloc:&lt;LANGUAGE&gt;          | Lines of code without empty lines and comments | SUM | to be done
+| coderadar:size:cloc:&lt;LANGUAGE&gt;          | Comment lines of code. | SUM | to be done
+| coderadar:size:eloc:&lt;LANGUAGE&gt;          | Effective Lines of Code (SLOC without "header" and "footer" lines like single braces or import statements) | SUM | to be done
 | coderadar:size:elocPerMethod:java | Effective Lines of Code per Method | AVG | to be done
 | coderadar:size:elocPerClass:java  | Effective Lines of Code per Method | AVG | to be done
 | coderadar:size:methodsPerClass:java | Number of methods per class | AVG | to be done
