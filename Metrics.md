@@ -1,23 +1,21 @@
 This page gives an overview of metrics that can be or might someday be supported by coderadar.
 
-# Lines of Code Metrics
+# Code Size Metrics
 | Metric name   | Description   | Aggregation | Analyzer
 | --------------|---------------|---------|-------
-| coderadar:loc:loc           | Physical Lines of code including empty lines and comments. | SUM | to be done
-| coderadar:loc:sloc          | Lines of code without empty lines and comments | SUM | to be done
-| coderadar:loc:cloc          | Comment lines of code. | SUM | to be done
-| coderadar:loc:eloc          | Effective Lines of Code (SLOC without "header" and "footer" lines like single braces or import statements) | SUM | to be done
-| coderadar:loc:elocPerMethod | Effective Lines of Code per Method | AVG | to be done
+| coderadar:size:loc:<LANGUAGE>           | Physical Lines of code including empty lines and comments. | SUM | to be done
+| coderadar:size:sloc:<LANGUAGE>          | Lines of code without empty lines and comments | SUM | to be done
+| coderadar:size:cloc:<LANGUAGE>          | Comment lines of code. | SUM | to be done
+| coderadar:size:eloc:<LANGUAGE>          | Effective Lines of Code (SLOC without "header" and "footer" lines like single braces or import statements) | SUM | to be done
+| coderadar:size:elocPerMethod:java | Effective Lines of Code per Method | AVG | to be done
+| coderadar:size:elocPerClass:java  | Effective Lines of Code per Method | AVG | to be done
+| coderadar:size:methodsPerClass:java | Number of methods per class | AVG | to be done
 
 # File Metrics
 File Metrics are metrics that describe a single source code file. These metrics can be aggregated over several files or the whole codebase.
 
 | Metric name   | Description   | Comment | Input
 | --------------|---------------|---------|-------
-| Lines of Code | Lines of Code for each programming language and aggregated over all languages. ||Source Code File
-| Lines per Method / Class | ||Source Code File
-| Methods per Class | Number of methods within a class | | Source Code File
-| Comment lines | No. of comment lines in a file | |Source Code File
 | Percentage of Comments | Percentage of comments relative to all code lines | |
 | Checkstyle Violations | One metric for each checkstyle violation (Java). | |Source Code File
 | Findbugs Violations | One metric for each Findbugs violation | Findbugs operates on bytecode not on source files!| Bytecode File
