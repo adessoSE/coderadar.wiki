@@ -1,7 +1,7 @@
 This page describes the analyzers that come with coderadar and the metrics they produce
 
 # Lines of Code Metrics
-The following Lines of code metrics are provided by *org.wickedsource.coderadar.analyzer.loc.LocAnalyzerPlugin*
+The following Lines of code metrics are provided by ***org.wickedsource.coderadar.analyzer.loc.LocAnalyzerPlugin***
 
 | Metric name   | Description   | Aggregation
 | --------------|---------------|---------
