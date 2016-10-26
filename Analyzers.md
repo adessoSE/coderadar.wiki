@@ -1,7 +1,7 @@
 This page describes the analyzers that come with coderadar and the metrics they produce
 
 # Lines of Code Metrics
-The following Lines of code metrics are provided by ***org.wickedsource.coderadar.analyzer.loc.LocAnalyzerPlugin***
+The following Lines of code metrics are provided by ***org.wickedsource.coderadar.analyzer.loc.LocAnalyzerPlugin***. The Lines of Code analyzer is built to eventually support multiple programming languages, however it currently only supports Java. Other languages have yet to be added. The language is part of the metric name, see placeholder &lt;LANGUAGE&gt; below.
 
 | Metric name   | Description   | Aggregation
 | --------------|---------------|---------
