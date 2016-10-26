@@ -14,6 +14,7 @@ This analyzer produces lines of code metrics. The Lines of Code analyzer is buil
 
 # Checkstyle Violations
 ***org.wickedsource.coderadar.analyzer.checkstyle.CheckstyleSourceCodeFileAnalyzerPlugin***
+
 This plugin runs Checkstyle over the source code files and creates metric values for each checkstyle violation. You can define which checkstyle violations to count by providing a checkstyle configuration file (see [here](http://thombergs.github.io/coderadar/1.0.0-SNAPSHOT/docs/restapi.html#_uploading_an_analyzer_configuration_file)). This configuration file should conform to checkstyles configuration file format. 
 
 All metrics produced by this analyzer plugin follow the naming convention "checkstyle:<VIOLATION_ID>" where VIOLATION_ID is the name of the violation that checkstyle uses.
