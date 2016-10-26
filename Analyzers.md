@@ -2,6 +2,7 @@ This page describes the analyzers that come with coderadar and the metrics they 
 
 # Lines of Code Metrics
 The following Lines of code metrics are provided by *org.wickedsource.coderadar.analyzer.loc.LocAnalyzerPlugin*
+
 | Metric name   | Description   | Aggregation
 | --------------|---------------|---------
 | coderadar:size:loc:&lt;LANGUAGE&gt;           | Physical Lines of code including empty lines and comments. | SUM 
