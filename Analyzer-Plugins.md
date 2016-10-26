@@ -9,3 +9,6 @@ The following Lines of code metrics are provided by ***org.wickedsource.coderada
 | coderadar:size:sloc:&lt;LANGUAGE&gt;          | Lines of code without empty lines and comments | SUM 
 | coderadar:size:cloc:&lt;LANGUAGE&gt;          | Comment lines of code. | SUM 
 | coderadar:size:eloc:&lt;LANGUAGE&gt;          | Effective Lines of Code (SLOC without "header" and "footer" lines like single braces or import statements) | SUM 
+
+# Checkstyle Violations
+The analyzer plugin org.wickedsource.coderadar.analyzer.checkstyle.CheckstyleSourceCodeFileAnalyzerPlugin runs checkstyle over the source code files and creates metric values for each checkstyle violation. You can configure the checkstyle analyzer by providing a checkstyle configuration file (see (http://thombergs.github.io/coderadar/1.0.0-SNAPSHOT/docs/restapi.html#_uploading_an_analyzer_configuration_file)[here])
