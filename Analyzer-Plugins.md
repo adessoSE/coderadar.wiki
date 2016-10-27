@@ -3,7 +3,7 @@ This page describes the analyzers that come with coderadar and the metrics they 
 # Lines of Code Metrics
 ***org.wickedsource.coderadar.analyzer.loc.LocAnalyzerPlugin***
 
-This analyzer produces lines of code metrics. The Lines of Code analyzer is built to eventually support multiple programming languages, however it currently only supports Java. Other languages have yet to be added. The language is part of the metric name, see placeholder &lt;LANGUAGE&gt; below.
+This analyzer produces lines of code metrics. 
 
 | Metric name   | Description   | Aggregation
 | --------------|---------------|---------
@@ -11,6 +11,11 @@ This analyzer produces lines of code metrics. The Lines of Code analyzer is buil
 | coderadar:size:sloc:&lt;LANGUAGE&gt;          | Lines of code without empty lines and comments | SUM 
 | coderadar:size:cloc:&lt;LANGUAGE&gt;          | Comment lines of code. | SUM 
 | coderadar:size:eloc:&lt;LANGUAGE&gt;          | Effective Lines of Code (SLOC without "header" and "footer" lines like single braces or import statements) | SUM 
+
+Where LANGUAGE may be one of
+* java
+* xml
+* more to be added...
 
 # Checkstyle Violations
 ***org.wickedsource.coderadar.analyzer.checkstyle.CheckstyleSourceCodeFileAnalyzerPlugin***
