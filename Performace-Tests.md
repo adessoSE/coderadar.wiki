@@ -1,4 +1,7 @@
 ## 2017/02/12 ([Commit a5bc55](https://github.com/reflectoring/coderadar/commit/a5bc55f1086ccdcb937167baba83c433f713db3c))
+* ran test on coderadar project itself
+* Postgresql database
+* played Rocket League on the computer at the same time... ;)
 
 | Metric  | Max value during test |
 | ------------- | ------------- |
