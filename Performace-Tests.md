@@ -1,5 +1,4 @@
-**Commit: **
-https://github.com/reflectoring/coderadar/commit/a5bc55f1086ccdcb937167baba83c433f713db3c
+a5bc55f1086ccdcb937167baba83c433f713db3c
 
 coderadar.CommitToFileAssociator.files.oneMinuteRate        : 811,088205
 coderadar.CommitAnalyzer.commits.oneMinuteRate              : 0,958730
